@@ -2,7 +2,7 @@
 
 **Data Structures Semester Project | Group #5 | Section BSAI-3B**
 
-![CyberGuard Poster](CyberGuard_Poster.jpeg)
+<img width="1194" height="1600" alt="CyberGuard System" src="https://github.com/user-attachments/assets/cb262605-0cf9-41b2-8197-c5ee5bd1d879" />
 
 ## Overview
 
