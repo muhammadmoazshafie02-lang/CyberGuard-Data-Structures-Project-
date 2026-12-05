@@ -1,0 +1,36 @@
+========================================================================
+           DATA STRUCTURES SEMESTER PROJECT - GROUP DETAILS
+========================================================================
+
+Project Title      : CyberGuard System (AI-Based Cyber Threat Monitoring System)
+Group Number       : Group #5
+Section            : BSAI-3B
+Course Instructor  : Shehroz Tariq
+Semester           : Fall 2026
+GitHub Repository  : [Insert GitHub Repository Link Here]
+
+------------------------------------------------------------------------
+GROUP MEMBERS
+------------------------------------------------------------------------
+
+1. Name            : Muhammad Moaz Shafie
+   Roll Number     : 25F-0029
+   Role            : Core Data Structures (Circular Queue, Binary Max-Heap,
+                     Action Stack) & Tactical HUD GUI Integration
+
+2. Name            : Sahrish Batool
+   Roll Number     : 25F-0038
+   Role            : Network & Threat Engine (53-Bucket Hash Table,
+                     Directed Graph with BFS, 6-Rule Detection & Simulator)
+
+------------------------------------------------------------------------
+INCLUDED DELIVERABLES
+------------------------------------------------------------------------
+- CyberGuard_Backend.cpp               : Standalone Console Backend (Zero STL)
+- CyberGuard_Frontend.cpp              : Single-File Win32 & GDI+ GUI Version
+- Modular_Backend/                     : 2-Member 3-File Format (.h / .cpp / main.cpp)
+- Group_5_AI-3B_CyberGuard_Report.docx : Full Project Report & Source Code
+- Group_Members.txt                    : Group & Member Information
+- CyberGuard_Poster.jpeg               : Promotional Project Poster
+- README.md                            : GitHub Repository Documentation
+========================================================================
