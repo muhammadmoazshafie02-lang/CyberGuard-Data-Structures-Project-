@@ -7,7 +7,9 @@ Group Number       : Group #5
 Section            : BSAI-3B
 Course Instructor  : Shehroz Tariq
 Semester           : Fall 2026
-GitHub Repository  : [Insert GitHub Repository Link Here]
+GitHub Repository  : https://github.com/muhammadmoazshafie02-lang/CyberGuard-Data-Structures-Project-
+LinkedIn Link	   : https://www.linkedin.com/posts/sahrish-batool-ab521b329_cpp-datastructures-cybersecurity-ugcPost-7534984116283514880-mcNG/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFLKyWkB91DwfgJDsvqS3hALWwvb4yQ7vsM
+					 https://www.linkedin.com/feed/update/urn:li:activity:7534987339861848064/
 
 ------------------------------------------------------------------------
 GROUP MEMBERS
